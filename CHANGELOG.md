@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 (2026-12-08)
+
+- `TelloApiException.data` Javadoc names `reason` or `detail` as examples instead of
+  `missingVariables`: the API no longer returns `missing_variables` and places a crew
+  call even when some of its variables are missing.
+
 ## 0.2.0 (2026-11-19)
 
 ### Added (REST resource API)

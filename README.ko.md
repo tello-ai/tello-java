@@ -24,7 +24,7 @@ Gradle:
 
 ```kotlin
 dependencies {
-    implementation("io.telloai:tello-sdk:0.2.0")
+    implementation("io.telloai:tello-sdk:0.2.1")
 }
 ```
 
@@ -34,7 +34,7 @@ Maven:
 <dependency>
     <groupId>io.telloai</groupId>
     <artifactId>tello-sdk</artifactId>
-    <version>0.2.0</version>
+    <version>0.2.1</version>
 </dependency>
 ```
 
